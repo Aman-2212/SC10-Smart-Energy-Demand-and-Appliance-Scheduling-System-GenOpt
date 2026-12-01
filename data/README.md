@@ -62,3 +62,73 @@ The current dataset is a simulated starter dataset created for the GenOpt SC10 p
 
 ### Data limitations
 The starter data is simulated and does not represent real electricity measurements. Any additional generated scenarios will be labelled as synthetic data.
+## Step 2 - Simulation Assumptions and References
+
+### Data Generation Method
+
+The dataset is generated from the team's original
+24-hour synthetic electricity demand profile.
+
+- Random seed: 42
+- Simulation period: 450 days
+- Total hourly records: 10800
+- Daily demand variation: 85% to 115% of base demand
+- Seasonal temperature variation: +/- 5 degrees Celsius
+- Random temperature variation: +/- 2 degrees Celsius
+- Random demand variation: +/- 0.15 kW
+- Demand values are restricted to non-negative values.
+
+### Simulated Electricity Tariffs
+
+| Time Period | Hours | Tariff (INR/kWh) |
+|---|---|---:|
+| Off-peak | 00:00-06:00 | 4 |
+| Normal | 06:00-18:00 | 6 |
+| Peak | 18:00-22:00 | 10 |
+| Normal | 22:00-24:00 | 6 |
+
+These tariffs are experimental assumptions inspired
+by time-of-day electricity pricing. They are not
+official electricity billing rates.
+
+### Appliance Power Assumptions
+
+| Appliance | Power (kW) | Duration (hours) |
+|---|---:|---:|
+| Washing Machine | 1.2 | 2 |
+| Water Heater | 2.0 | 2 |
+| Refrigerator | 0.4 | 24 |
+| Dishwasher | 1.0 | 1 |
+| Air Conditioner | 1.8 | 3 |
+
+The power ratings and operating durations are
+simplified simulation assumptions. Actual ratings
+depend on the appliance model and operating conditions.
+
+### References
+
+1. Ministry of Power, Government of India.
+   Implementation of Time of Day Electricity
+   Tariff System, 2 August 2023.
+   https://www.pib.gov.in/PressReleasePage.aspx?PRID=1945236
+
+2. U.S. Department of Energy.
+   Microhydropower Handbook, Volume 1,
+   Table 3-1: Typical Household Appliance Loads.
+   https://www1.eere.energy.gov/water/pdfs/doewater-10107-vol.1-pt1.pdf
+
+### Source Limitations
+
+The references provide background information
+about appliance electricity consumption and
+time-dependent pricing.
+
+They are not the direct source of the generated
+dataset or its exact numerical values.
+
+Temperature variation, demand variation and
+appliance operating schedules are team-defined
+simulation parameters.
+
+The dataset is intended for academic experimentation
+and requires real-world validation before deployment.

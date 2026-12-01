@@ -121,3 +121,39 @@ Team Size: 3
 
 The project lead has implemented the Step 2 data pipeline.
 Individual contributions will be recorded based on completed work.
+## 13. GA Scheduling Scenario Preparation
+
+- Total synthetic scenarios: 600
+- Random seed: 42
+- Scenarios per category: 100
+
+| Scenario Type | Records | Expected Status |
+|---|---:|---|
+| Normal | 100 | ACCEPT |
+| Peak tariff | 100 | ACCEPT |
+| Tight window | 100 | ACCEPT |
+| High demand | 100 | ACCEPT |
+| Impossible schedule | 100 | REJECT |
+| Invalid input | 100 | REJECT |
+
+### Reproducibility
+
+Run:
+- python src/generate_scenarios.py
+- python src/validate_scenarios.py
+
+### Evidence Files
+
+- data/processed/ga_scheduling_scenarios.csv
+- results/step2/scenario_generation.txt
+- results/step2/scenario_validation.txt
+- notebooks/01_data_inspection.ipynb
+- results/data_quality_summary.md
+
+### Limitations
+
+The scenarios represent single-appliance scheduling
+constraints using synthetic parameters.
+
+Actual multi-appliance GA optimization and performance
+evaluation will be implemented in later project steps.
