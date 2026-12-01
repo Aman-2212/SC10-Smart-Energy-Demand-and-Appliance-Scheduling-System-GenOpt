@@ -101,3 +101,18 @@ experimental ANN-based demand forecasting.
 
 GA scenario preparation and real-world validation
 remain separate tasks.
+## Numerical Data Quality Summary
+
+| Feature | Minimum | Maximum | Mean | Unit |
+|---|---:|---:|---:|---|
+| Hour | 0 | 23 | 11.50 | Hour |
+| Energy Demand | 1.05 | 4.55 | 2.43 | kW |
+| Temperature | 19.14 | 38.97 | 27.99 | °C |
+| Electricity Tariff | 4.00 | 10.00 | 6.17 | INR/kWh |
+
+The statistics are calculated from 10,800
+synthetic energy demand records.
+
+All numerical values fall within the defined
+simulation ranges. No negative demand or
+negative tariff values were detected.
