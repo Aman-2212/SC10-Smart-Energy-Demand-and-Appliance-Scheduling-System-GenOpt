@@ -255,8 +255,8 @@ Run prediction consistency verification:
 | 4 | Baseline comparison | Complete |
 | 5 | Working Streamlit application | Complete |
 | 6 | Testing and validation | Complete |
-| 7 | Final documentation and rehearsal | In Progress |
-| 8 | Final demonstration and handover | Pending |
+| Step 7 – Final Documentation | Technical work completed |
+| Step 8 – Final Handover | Final verification in progress |
 
 ## Project Documentation
 
