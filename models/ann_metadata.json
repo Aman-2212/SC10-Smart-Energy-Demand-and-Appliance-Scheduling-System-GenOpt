@@ -1,0 +1,40 @@
+{
+    "project": "SC10 - GenOpt",
+    "model_type": "ANN - MLPRegressor",
+    "task": "Energy Demand Prediction",
+    "features": [
+        "hour",
+        "temperature_c",
+        "tariff_per_kwh"
+    ],
+    "target": "historical_load_kw",
+    "target_unit": "kW",
+    "hidden_layers": [
+        32,
+        16
+    ],
+    "activation": "relu",
+    "optimizer": "adam",
+    "random_seed": 42,
+    "dataset_type": "Synthetic",
+    "training_records": 7560,
+    "validation_records": 1620,
+    "testing_records": 1620,
+    "training_iterations": 120,
+    "final_training_loss": 0.02633056398500024,
+    "validation_metrics": {
+        "Dataset": "Validation",
+        "MAE (kW)": 0.20024365792997614,
+        "RMSE (kW)": 0.24533997344399988,
+        "R2 Score": 0.8729720378223578
+    },
+    "test_metrics": {
+        "Dataset": "Test",
+        "MAE (kW)": 0.19188213178779576,
+        "RMSE (kW)": 0.23535283276154464,
+        "R2 Score": 0.8850640739841686
+    },
+    "python_version": "3.13.15",
+    "sklearn_version": "1.9.1",
+    "model_file": "ann_energy_model.joblib"
+}
