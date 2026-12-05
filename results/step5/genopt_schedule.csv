@@ -1,0 +1,2 @@
+Appliance,Start Hour,Finish Hour,Energy (kWh),Baseline Cost (INR),Optimized Cost (INR),Savings (INR),Constraints Satisfied
+Washing Machine,22,24,4.0,40.0,24.0,16.0,True
